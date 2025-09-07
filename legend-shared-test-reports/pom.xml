@@ -93,6 +93,16 @@
         </dependency>
         <dependency>
             <groupId>org.finos.legend.shared</groupId>
+            <artifactId>legend-shared-pac4j-ping</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>*</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>org.finos.legend.shared</groupId>
             <artifactId>legend-shared-opentracing-base</artifactId>
             <exclusions>
                 <exclusion>
