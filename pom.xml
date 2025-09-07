@@ -334,6 +334,11 @@
             </dependency>
             <dependency>
                 <groupId>org.finos.legend.shared</groupId>
+                <artifactId>legend-shared-pac4j-ping</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.finos.legend.shared</groupId>
                 <artifactId>legend-shared-pac4j-gitlab</artifactId>
                 <version>${project.version}</version>
             </dependency>
